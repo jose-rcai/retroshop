@@ -1,5 +1,5 @@
 import { createContext, useContext, useEffect, useState } from 'react';
-import { onAuthStateChange, getCurrentUser, login as authLogin, logout as authLogout } from '../services/authService';
+import { onAuthStateChange, getCurrentUser, login as authLogin, logout as authLogout, signUp } from '../services/authService';
 
 const AuthContext = createContext({});
 
@@ -39,6 +39,12 @@ export const AuthProvider = ({ children }) => {
     return user;
   };
 
+  const signup = async (email, password) => {
+    const { user } = await signUp(email, password);
+    setUser(user);
+    return user;
+  };
+
   const logout = async () => {
     await authLogout();
     setUser(null);
@@ -48,6 +54,7 @@ export const AuthProvider = ({ children }) => {
     user,
     loading,
     login,
+    signup,
     logout,
     isAuthenticated: !!user,
   };

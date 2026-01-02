@@ -84,8 +84,8 @@ const LoginPage = () => {
           <div className="mt-6 text-center">
             <p className="text-sm font-retro text-gray-400">
               Don't have an account?{' '}
-              <Link to="/catalog" className="text-neon-cyan hover:text-neon-purple transition-colors">
-                Browse products instead
+              <Link to="/signup" className="text-neon-cyan hover:text-neon-purple transition-colors">
+                Sign up here
               </Link>
             </p>
           </div>
@@ -93,9 +93,7 @@ const LoginPage = () => {
 
         <div className="mt-6 p-4 bg-dark-panel/50 border-2 border-neon-cyan/30">
           <p className="text-xs font-retro text-neon-cyan text-center">
-            💡 To sell products on Retroshop, you need a seller account.
-            <br />
-            Contact admin to get access.
+            💡 New to Retroshop? Sign up to start selling retro games!
           </p>
         </div>
       </div>

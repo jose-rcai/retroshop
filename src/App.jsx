@@ -9,6 +9,7 @@ import HomePage from './pages/HomePage';
 import CatalogPage from './pages/CatalogPage';
 import ProductDetailPage from './pages/ProductDetailPage';
 import LoginPage from './pages/LoginPage';
+import SignupPage from './pages/SignupPage';
 import AddProductPage from './pages/AddProductPage';
 import NotFoundPage from './pages/NotFoundPage';
 
@@ -47,6 +48,7 @@ function App() {
             <Route path="catalog" element={<CatalogPage />} />
             <Route path="product/:id" element={<ProductDetailPage />} />
             <Route path="login" element={<LoginPage />} />
+            <Route path="signup" element={<SignupPage />} />
             <Route
               path="admin/add-product"
               element={
